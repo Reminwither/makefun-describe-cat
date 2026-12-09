@@ -1,3 +1,9 @@
+"""Write the bounty entry, which has a 200-character limit.
+
+Create the output directory if needed and write entry.txt without a trailing
+newline. Use MAKEFUN_OUTPUT_DIR if set, or /output otherwise.
+"""
+
 import os
 from pathlib import Path
 
